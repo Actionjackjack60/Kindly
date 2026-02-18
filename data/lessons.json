@@ -1,0 +1,77 @@
+{
+  "id": "es-intro-kindly",
+  "title": "Spanish Basics: Friendly Phrases",
+  "language": "Spanish",
+  "items": [
+    {
+      "id": 1,
+      "targetSentence": "El gato duerme en la silla.",
+      "options": ["The cat sleeps on the chair.", "The dog sleeps on the floor.", "The chair is sleeping."],
+      "correctOption": "The cat sleeps on the chair.",
+      "mood": "normal"
+    },
+    {
+      "id": 2,
+      "targetSentence": "Yo bebo agua por la mañana.",
+      "options": ["I drink water in the morning.", "I eat bread in the morning.", "Morning drinks me."],
+      "correctOption": "I drink water in the morning.",
+      "mood": "normal"
+    },
+    {
+      "id": 3,
+      "targetSentence": "Nosotros caminamos al parque.",
+      "options": ["We walk to the park.", "We run from the park.", "The park walks to us."],
+      "correctOption": "We walk to the park.",
+      "mood": "normal"
+    },
+    {
+      "id": 4,
+      "targetSentence": "La ventana está abierta toda la noche.",
+      "options": ["The window is open all night.", "The window closes at noon.", "Night opens the window politely."],
+      "correctOption": "The window is open all night.",
+      "mood": "curious"
+    },
+    {
+      "id": 5,
+      "targetSentence": "Mi vecino siempre sonríe cuando no hay nadie.",
+      "options": ["My neighbor always smiles when nobody is around.", "My neighbor sings every morning.", "Nobody smiles at my neighbor."],
+      "correctOption": "My neighbor always smiles when nobody is around.",
+      "mood": "curious"
+    },
+    {
+      "id": 6,
+      "targetSentence": "La sopa está fría, pero la cuchara está tibia.",
+      "options": ["The soup is cold, but the spoon is warm.", "The soup is hot and the spoon is broken.", "The spoon is cold because it is sad."],
+      "correctOption": "The soup is cold, but the spoon is warm.",
+      "mood": "curious"
+    },
+    {
+      "id": 7,
+      "targetSentence": "Escucho pasos en el pasillo vacío.",
+      "options": ["I hear footsteps in the empty hallway.", "I clean the empty hallway.", "The hallway learns my steps."],
+      "correctOption": "I hear footsteps in the empty hallway.",
+      "mood": "unsettling"
+    },
+    {
+      "id": 8,
+      "targetSentence": "El reloj se detiene cuando lo miro.",
+      "options": ["The clock stops when I look at it.", "I stop looking at the clock.", "The clock is late for lunch."],
+      "correctOption": "The clock stops when I look at it.",
+      "mood": "unsettling"
+    },
+    {
+      "id": 9,
+      "targetSentence": "La casa respira en silencio al amanecer.",
+      "options": ["The house breathes quietly at dawn.", "The house is painted at dawn.", "Dawn is sleeping in the house."],
+      "correctOption": "The house breathes quietly at dawn.",
+      "mood": "unsettling"
+    },
+    {
+      "id": 10,
+      "targetSentence": "Tu nombre aparece en mi cuaderno antes de escribirlo.",
+      "options": ["Your name appears in my notebook before I write it.", "I forget your name in my notebook.", "The notebook writes my name for me."],
+      "correctOption": "Your name appears in my notebook before I write it.",
+      "mood": "unsettling"
+    }
+  ]
+}
